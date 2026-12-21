@@ -37,7 +37,7 @@ jobs:
       # Step 4: Generate changelog using requarks/changelog-action
       - name: Generate Changelog
         id: changelog
-        uses: requarks/changelog-action@7ce6be4c4d2233ae2a943694ca34f23aeafa1054 # v1
+        uses: requarks/changelog-action@bb0f257cc9bf3b652c06448c67233d79121e9cf9 # v1
         with:
           token: ${{ github.token }}
 
